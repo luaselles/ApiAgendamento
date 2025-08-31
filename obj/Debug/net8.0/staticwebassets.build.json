@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "R+NQsUlRvpPjmojYAMmITKbytDt3YSatQwDhcCBEOiA=",
+  "Source": "MeetingPlusAPI",
+  "BasePath": "_content/MeetingPlusAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
